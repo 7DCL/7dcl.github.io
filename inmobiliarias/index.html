@@ -3,14 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Asistente de WhatsApp con IA para inmobiliarias en Neuquén · DCL</title>
 <meta name="description" content="Enrico responde consultas por propiedades las 24 horas, pide los datos del interesado, coordina visitas y le deja al asesor cada contacto ordenado. Neuquén y Alto Valle.">
 <link rel="canonical" href="https://7dcl.github.io/inmobiliarias/">
 <meta property="og:title" content="Asistente de WhatsApp con IA para inmobiliarias en Neuquén">
 <meta property="og:description" content="Enrico responde consultas por propiedades las 24 horas, pide los datos del interesado, coordina visitas y le deja al asesor cada contacto ordenado. Neuquén y Alto Valle.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="DCL Inteligencia a Medida">
+<meta property="og:image" content="https://7dcl.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DCL Inteligencia a Medida: Enrico atiende a tus clientes las 24 horas">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://7dcl.github.io/inmobiliarias/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%238a5a2b'/%3E%3Cg fill='none' stroke='%23f3e2cc' stroke-linecap='round' stroke-width='9'%3E%3Cpath d='M100 52A48 48 0 1 1 52.5 107'/%3E%3Cpath d='M100 74A26 26 0 1 1 74.3 104'/%3E%3C/g%3E%3Ccircle cx='100' cy='100' r='9' fill='%23f3e2cc'/%3E%3Ccircle cx='52.5' cy='107' r='10' fill='%23e3a35d'/%3E%3C/svg%3E">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#241810">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
@@ -23,7 +35,7 @@
     <div class="nav">
       <a class="brand" href="../" aria-label="DCL Inteligencia a Medida, inicio"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#8a5a2b"/><g fill="none" stroke="#f3e2cc" stroke-linecap="round"><path d="M100 52 A48 48 0 1 1 52.5 107" stroke-width="9"/><path d="M100 74 A26 26 0 1 1 74.3 104" stroke-width="9" opacity=".85"/></g><circle cx="100" cy="100" r="9" fill="#f3e2cc"/><circle cx="52.5" cy="107" r="10" fill="#e3a35d"/><circle cx="74.3" cy="104" r="8" fill="#e3a35d"/><circle cx="100" cy="52" r="8" fill="#f3e2cc"/><path d="M52.5 107 L74.3 104 L100 100" stroke="#e3a35d" stroke-width="4" fill="none" stroke-linecap="round"/></svg><span><b>DCL</b><small>INTELIGENCIA A MEDIDA</small></span></a>
       <button type="button" class="themebtn" id="themeBtn" aria-label="Cambiar entre modo claro y oscuro">☾</button>
-      <a class="btn" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20un%20negocio%20de%20inmobiliarias%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener">Escribinos</a>
+      <a class="btn" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20una%20inmobiliaria%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener">Escribinos</a>
     </div>
     <div class="hero-grid">
       <div>
@@ -31,7 +43,7 @@
         <h1>Cada consulta por una propiedad, <em>respondida en el momento</em>.</h1>
         <p class="lead">Las consultas llegan a la noche y el fin de semana, justo cuando nadie atiende. Enrico responde, pregunta lo que el asesor necesita saber y coordina la visita.</p>
         <div class="cta">
-          <a class="btn main" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20un%20negocio%20de%20inmobiliarias%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener">Quiero verlo en mi negocio</a>
+          <a class="btn main" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20una%20inmobiliaria%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener">Quiero verlo en mi negocio</a>
           <a class="btn ghost" href="../#rubros">Ver todos los rubros</a>
         </div>
         <p class="crumbs"><a href="../">Inicio</a> › Inmobiliarias</p>
@@ -76,11 +88,12 @@
   </div>
 </section>
 </main>
-<a class="wa-flotante" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20un%20negocio%20de%20inmobiliarias%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">💬 <span>WhatsApp</span></a>
+<a class="wa-flotante" href="https://wa.me/5492995464413?text=Hola%2C%20tengo%20una%20inmobiliaria%20y%20quiero%20ver%20c%C3%B3mo%20funciona%20Enrico" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">💬 <span>WhatsApp</span></a>
 <footer>
   <div class="wrap">
     <span><b>DCL</b> · Inteligencia a medida para pymes y servicios petroleros · Neuquén</span>
     <span><a class="flink" href="https://wa.me/5492995464413" target="_blank" rel="noopener">WhatsApp: +54 9 299 546-4413</a> · <a class="flink" href="https://www.instagram.com/ia.dcl/" target="_blank" rel="noopener">Instagram @ia.dcl</a></span>
+    <nav class="legales" aria-label="Información legal"><a href="../privacidad/">Privacidad</a> · <a href="../terminos/">Términos y condiciones</a> · <a href="../privacidad/#cookies">Cookies</a></nav>
   </div>
 </footer>
 <script>
@@ -90,5 +103,6 @@ function paint(){tb.textContent=dark()?'☀':'☾'}
 try{var s=localStorage.getItem('dcl-theme');if(s)root.setAttribute('data-theme',s)}catch(_){}
 paint();tb.addEventListener('click',function(){var n=dark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('dcl-theme',n)}catch(_){}paint()});})();
 </script>
+<script src="../assets/sitio.js" defer></script>
 </body>
 </html>

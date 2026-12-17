@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://7dcl.github.io/</loc></url><url><loc>https://7dcl.github.io/talleres-mecanicos/</loc></url><url><loc>https://7dcl.github.io/inmobiliarias/</loc></url><url><loc>https://7dcl.github.io/servicios-petroleros/</loc></url><url><loc>https://7dcl.github.io/consultorios/</loc></url><url><loc>https://7dcl.github.io/comercios/</loc></url><url><loc>https://7dcl.github.io/gastronomia/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://7dcl.github.io/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/talleres-mecanicos/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/inmobiliarias/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/servicios-petroleros/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/consultorios/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/comercios/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/gastronomia/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/privacidad/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://7dcl.github.io/terminos/</loc><lastmod>2026-12-17</lastmod></url>
+</urlset>
