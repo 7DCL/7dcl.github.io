@@ -3,13 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DCL Inteligencia a Medida</title>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Asistente con IA para WhatsApp y web en Neuquén · Enrico de DCL</title>
 <meta name="description" content="Enrico, el asistente con IA de DCL, atiende a los clientes de pymes y de empresas de servicios petroleros e industriales las 24 horas y le deja al equipo los contactos ordenados.">
-<meta property="og:title" content="DCL Inteligencia a Medida">
+<meta property="og:title" content="Enrico, el asistente con IA de DCL para tu WhatsApp y tu web">
 <meta property="og:description" content="IA aplicada a empresas: asistentes que atienden las 24 horas, contactos ordenados y herramientas de gestión.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="DCL Inteligencia a Medida">
+<meta property="og:image" content="https://7dcl.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DCL Inteligencia a Medida: Enrico atiende a tus clientes las 24 horas">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://7dcl.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%238a5a2b'/%3E%3Cg fill='none' stroke='%23f3e2cc' stroke-linecap='round' stroke-width='9'%3E%3Cpath d='M100 52A48 48 0 1 1 52.5 107'/%3E%3Cpath d='M100 74A26 26 0 1 1 74.3 104'/%3E%3C/g%3E%3Ccircle cx='100' cy='100' r='9' fill='%23f3e2cc'/%3E%3Ccircle cx='52.5' cy='107' r='10' fill='%23e3a35d'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://7dcl.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"DCL Inteligencia a Medida","description":"Enrico, asistente con IA para la web y el WhatsApp de pymes y empresas de servicios petroleros e industriales.","url":"https://7dcl.github.io/","logo":"https://7dcl.github.io/apple-touch-icon.png","image":"https://7dcl.github.io/og-image.png","telephone":"+54 9 299 546-4413","email":"7coceresd@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Neuquén","addressRegion":"Neuquén","addressCountry":"AR"},"areaServed":["Neuquén","Río Negro","Argentina"],"sameAs":["https://www.instagram.com/ia.dcl/"]}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#241810">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +32,7 @@
 /* Layout: banda oscura de marca arriba con el chat de ejemplo; luego secciones claras alternadas, cada herramienta contada como un rol. */
 :root{
   --bg:#fbf8f4; --surface:#ffffff; --fg:#2a1d12; --muted:#5a4a3a; --line:#e8dccb;
-  --accent:#a8641f; --accent-ink:#ffffff; --soft:#f4ebdd;
+  --accent:#98591b; --accent-ink:#ffffff; --soft:#f4ebdd;
   --hero-bg:#241810; --hero-fg:#f6e8d6; --hero-muted:#d8c2a5; --hero-accent:#e3a35d; --hero-line:rgba(227,163,93,.35);
   --bot:#ffffff; --user:#dcead4; --chat-bg:#efe7da;
   --ok:#2f7a4f;
@@ -139,6 +153,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .flink{color:var(--hero-accent);font-weight:600}
 .copymini{background:transparent;color:var(--hero-fg);border:1px solid var(--hero-line);border-radius:6px;padding:3px 9px;font:inherit;font-size:13px;cursor:pointer}
 footer b{color:var(--hero-fg)}
+footer .legales{flex-basis:100%;font-size:13.5px}
+footer .legales a{color:var(--hero-muted)}
+footer .legales a:hover{color:var(--hero-accent)}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.form-error{color:#ffb4a8;font-size:14px;font-weight:500;min-height:0}
+.form-error:empty{display:none}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7d}
 .todo{background:rgba(227,163,93,.2);color:var(--hero-accent);padding:1px 6px;border-radius:4px;font-weight:600}
 
 @media (max-width:900px){
@@ -226,13 +247,13 @@ body,.hero,.role,.phone,.pub,.mod,.step,.why div,.result,section{transition:back
 .rub button[aria-pressed="true"]{border-color:var(--hero-accent);color:var(--hero-accent)}
 .rub[hidden]{display:none}
 .costo.nuestro .tag{grid-column:1/-1;justify-self:start;background:var(--ok);color:var(--surface);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
-.wa-flotante{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:#1f9d55;color:#fff;font:600 15px var(--body);padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.wa-flotante{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:#178045;color:#fff;font:600 15px var(--body);padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .wa-flotante:hover{filter:brightness(1.08)}
 .nivel{display:flex;align-items:center;gap:14px;margin:44px 0 0;color:var(--muted);font-size:15px}
 .nivel::after{content:"";flex:1;height:1px;background:var(--line)}
 .nivel b{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:12.5px}
 @media (max-width:480px){.wa-flotante span{display:none}.wa-flotante{padding:14px}}
-.result a.wa-abrir{display:inline-block;margin-top:10px;margin-right:10px;background:#1f9d55;color:#fff;border-radius:10px;padding:11px 16px;font-weight:600;text-decoration:none}
+.result a.wa-abrir{display:inline-block;margin-top:10px;margin-right:10px;background:#178045;color:#fff;border-radius:10px;padding:11px 16px;font-weight:600;text-decoration:none}
 
 /* ajustes de revision: costos, selector de demo, boton copiar */
 .costo{background:var(--soft);border-radius:10px;padding:12px 16px;column-gap:28px}
@@ -482,18 +503,21 @@ footer .copymini:hover{background:rgba(255,255,255,.24)}
     <div>
       <form id="lead" autocomplete="off">
         <div class="row2">
-          <label for="f-nombre">Tu nombre<input id="f-nombre" name="nombre" type="text" required></label>
-          <label for="f-contacto">WhatsApp o mail<input id="f-contacto" name="contacto" type="text" required></label>
+          <label for="f-nombre">Tu nombre<input id="f-nombre" name="nombre" type="text" required minlength="2" maxlength="60" autocomplete="name"></label>
+          <label for="f-contacto">WhatsApp o mail<input id="f-contacto" name="contacto" type="text" required maxlength="80" inputmode="email" placeholder="299 154 123456 o tu@mail.com" aria-describedby="err-contacto"><span class="form-error" id="err-contacto" aria-live="polite"></span></label>
         </div>
         <div class="row2">
-          <label for="f-rubro">¿Qué hace tu empresa?<input id="f-rubro" name="rubro" type="text" placeholder="Carpintería, servicio de pozo, comercio…" required></label>
+          <label for="f-rubro">¿Qué hace tu empresa?<input id="f-rubro" name="rubro" type="text" placeholder="Carpintería, servicio de pozo, comercio…" required minlength="3" maxlength="80"></label>
           <label for="f-equipo">¿Cuántas personas son?
             <select id="f-equipo" name="equipo"><option value="" disabled selected>Seleccioná una opción...</option><option>Solo yo</option><option>2 a 5</option><option>6 a 15</option><option>Más de 15</option></select>
           </label>
         </div>
-        <label for="f-herr">¿Qué usás hoy para ordenar clientes y presupuestos?<input id="f-herr" name="herramientas" type="text" placeholder="Excel, cuaderno, WhatsApp..."></label>
-        <label for="f-dolor">¿Qué te gustaría resolver primero?<textarea id="f-dolor" name="necesidad" placeholder="Por ejemplo, contestar más rápido o no perder presupuestos"></textarea></label>
+        <label for="f-herr">¿Qué usás hoy para ordenar clientes y presupuestos?<input id="f-herr" name="herramientas" type="text" placeholder="Excel, cuaderno, WhatsApp..." maxlength="120"></label>
+        <label for="f-dolor">¿Qué te gustaría resolver primero?<textarea id="f-dolor" name="necesidad" placeholder="Por ejemplo, contestar más rápido o no perder presupuestos" maxlength="600"></textarea></label>
+        <label class="hp" aria-hidden="true">No completes este campo<input type="text" name="web" id="f-web" tabindex="-1" autocomplete="off"></label>
+        <p class="form-error" id="err-form" aria-live="polite"></p>
         <button class="btn" type="submit">Preparar mi consulta</button>
+        <p class="fine" style="font-size:13.5px;color:var(--hero-muted)">Al enviar tu consulta aceptás la <a href="privacidad/" style="color:var(--hero-accent)">política de privacidad</a>.</p>
       </form>
       <div class="result" id="result" hidden>
         <b>Tu consulta está lista.</b> Tocá el botón verde para mandarla por WhatsApp. Si preferís otro medio, copiá el mensaje y pegalo donde quieras. Esta página no envía nada por sí sola.
@@ -525,6 +549,7 @@ footer .copymini:hover{background:rgba(255,255,255,.24)}
   <div class="wrap">
     <span><b>DCL</b> · IA aplicada a empresas: pymes y servicios petroleros</span>
     <span><a class="flink" href="https://wa.me/5492995464413" target="_blank" rel="noopener">WhatsApp: +54 9 299 546-4413</a> · Mail: <span id="mailTxt">7coceresd@gmail.com</span> <button type="button" class="copymini" id="copyMail">Copiar</button></span>
+    <nav class="legales" aria-label="Información legal"><a href="privacidad/">Privacidad</a> · <a href="terminos/">Términos y condiciones</a> · <a href="privacidad/#cookies">Cookies</a></nav>
   </div>
 </footer>
 
@@ -625,8 +650,15 @@ footer .copymini:hover{background:rgba(255,255,255,.24)}
   start();
 
   var form=document.getElementById('lead'),result=document.getElementById('result'),rt=document.getElementById('resultText'),copy=document.getElementById('copyBtn');
+  var cont=document.getElementById('f-contacto'),errC=document.getElementById('err-contacto'),errF=document.getElementById('err-form'),t0=Date.now();
+  function contactoOk(v){v=v.trim();if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))return true;var d=v.replace(/[\s\-\(\)\.+]/g,'');return /^\d{8,15}$/.test(d)}
+  function revisarContacto(){var ok=!cont.value.trim()||contactoOk(cont.value);cont.setCustomValidity(ok?'':'Escribí un WhatsApp (con código de área) o un mail válido.');cont.setAttribute('aria-invalid',ok?'false':'true');errC.textContent=ok?'':'Escribí un WhatsApp con código de área (ej.: 299 154 123456) o un mail válido.';return ok}
+  cont.addEventListener('blur',revisarContacto);cont.addEventListener('input',function(){if(cont.getAttribute('aria-invalid')==='true')revisarContacto()});
   form.addEventListener('submit',function(e){
     e.preventDefault();
+    errF.textContent='';
+    if(document.getElementById('f-web').value||Date.now()-t0<3000){errF.textContent='No pudimos preparar la consulta. Probá de nuevo en unos segundos.';return}
+    if(!revisarContacto()||!form.checkValidity()){form.reportValidity();return}
     var g=function(id){return document.getElementById(id).value.trim()};
     rt.textContent='Nombre: '+g('f-nombre')+'\nContacto: '+g('f-contacto')+'\nRubro: '+g('f-rubro')+'\nEquipo: '+g('f-equipo')+'\nHoy usa: '+(g('f-herr')||'sin completar')+'\nQuiere resolver: '+(g('f-dolor')||'sin completar');
     document.getElementById('waAbrir').href='https://wa.me/5492995464413?text='+encodeURIComponent('Hola, quiero una demo de Enrico.\n'+rt.textContent);
@@ -640,5 +672,6 @@ footer .copymini:hover{background:rgba(255,255,255,.24)}
 })();
 </script>
 
+<script src="assets/sitio.js" defer></script>
 </body>
 </html>

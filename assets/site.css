@@ -2,7 +2,7 @@
 /* Layout: banda oscura de marca arriba con el chat de ejemplo; luego secciones claras alternadas, cada herramienta contada como un rol. */
 :root{
   --bg:#fbf8f4; --surface:#ffffff; --fg:#2a1d12; --muted:#5a4a3a; --line:#e8dccb;
-  --accent:#a8641f; --accent-ink:#ffffff; --soft:#f4ebdd;
+  --accent:#98591b; --accent-ink:#ffffff; --soft:#f4ebdd;
   --hero-bg:#241810; --hero-fg:#f6e8d6; --hero-muted:#d8c2a5; --hero-accent:#e3a35d; --hero-line:rgba(227,163,93,.35);
   --bot:#ffffff; --user:#dcead4; --chat-bg:#efe7da;
   --ok:#2f7a4f;
@@ -210,13 +210,13 @@ body,.hero,.role,.phone,.pub,.mod,.step,.why div,.result,section{transition:back
 .rub button[aria-pressed="true"]{border-color:var(--hero-accent);color:var(--hero-accent)}
 .rub[hidden]{display:none}
 .costo.nuestro .tag{grid-column:1/-1;justify-self:start;background:var(--ok);color:var(--surface);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
-.wa-flotante{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:#1f9d55;color:#fff;font:600 15px var(--body);padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.wa-flotante{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:8px;background:#178045;color:#fff;font:600 15px var(--body);padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .wa-flotante:hover{filter:brightness(1.08)}
 .nivel{display:flex;align-items:center;gap:14px;margin:44px 0 0;color:var(--muted);font-size:15px}
 .nivel::after{content:"";flex:1;height:1px;background:var(--line)}
 .nivel b{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:12.5px}
 @media (max-width:480px){.wa-flotante span{display:none}.wa-flotante{padding:14px}}
-.result a.wa-abrir{display:inline-block;margin-top:10px;margin-right:10px;background:#1f9d55;color:#fff;border-radius:10px;padding:11px 16px;font-weight:600;text-decoration:none}
+.result a.wa-abrir{display:inline-block;margin-top:10px;margin-right:10px;background:#178045;color:#fff;border-radius:10px;padding:11px 16px;font-weight:600;text-decoration:none}
 
 /* ajustes de revision: costos, selector de demo, boton copiar */
 .costo{background:var(--soft);border-radius:10px;padding:12px 16px;column-gap:28px}
@@ -255,3 +255,23 @@ footer .copymini:hover{background:rgba(255,255,255,.24)}
 .otros a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--fg);background:var(--surface)}
 .phone .log.static{height:auto;overflow:visible}
 @media (max-width:820px){.feat{grid-template-columns:1fr}}
+
+/* paginas legales, 404 y enlaces legales del pie */
+.legal-hero{padding-block:30px 64px;max-width:760px}
+.legal-hero h1{font-size:clamp(36px,5vw,58px);font-weight:800;color:#fff;margin-top:14px}
+.legal-hero h1 em{font-style:normal;color:var(--hero-accent)}
+.legal-hero .lead{font-size:19px;color:var(--hero-muted);margin-top:18px}
+.legal{max-width:780px}
+.legal h2{font-size:clamp(22px,2.6vw,28px);font-weight:800;margin:40px 0 12px}
+.legal p,.legal li{color:var(--muted);font-size:16.5px}
+.legal p+p{margin-top:12px}
+.legal ul{margin:12px 0 0;padding-left:22px;display:grid;gap:8px}
+.legal b{color:var(--fg)}
+.legal a:not(.btn){color:var(--accent);font-weight:600}
+.legal .legal-fecha{font-size:14.5px}
+.legal .legal-cita{border-left:3px solid var(--accent);padding:4px 0 4px 14px;font-size:15px}
+.legal .cta{display:flex;flex-wrap:wrap;gap:12px}
+.legal .btn.ghost{color:var(--accent)}
+footer .legales{flex-basis:100%;font-size:13.5px}
+footer .legales a{color:var(--hero-muted)}
+footer .legales a:hover{color:var(--hero-accent)}
