@@ -1,15 +1,5 @@
-/* Aviso de cookies y analítica sin cookies. Se carga en todas las páginas. */
+/* Aviso de cookies. Se carga en todas las páginas. */
 (function(){
-  /* Analítica: GoatCounter es gratis y no usa cookies. Para activarla, poné acá
-     el código de tu cuenta (ej.: 'dcl' si la dirección es https://dcl.goatcounter.com). */
-  var GOATCOUNTER='';
-  if(GOATCOUNTER&&location.hostname==='7dcl.github.io'){
-    var s=document.createElement('script');s.async=true;
-    s.src='https://gc.zgo.at/count.js';
-    s.setAttribute('data-goatcounter','https://'+GOATCOUNTER+'.goatcounter.com/count');
-    document.head.appendChild(s);
-  }
-
   /* Aviso informativo: no bloquea la página y se muestra una sola vez. */
   var KEY='dcl-aviso-cookies';
   try{if(localStorage.getItem(KEY))return}catch(_){return}
